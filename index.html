@@ -4,9 +4,10 @@
 <link rel="stylesheet" href="styles/deployors-media.css"><script src="scripts/deployors-media.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="سوقنا مساحة عربية تجمع المتاجر ومنتجاتها في تجربة واحدة.">
+<meta name="description" content="سوقنا مساحة عربية تجمع المتاجر ومنتجاتها.">
 <title>سوقنا | سوق يجمع طموحك</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M10 37V21a14 14 0 0 1 28 0v16M6 37h36' fill='none' stroke='%23007F6E' stroke-width='3'/%3E%3Crect x='29' y='29' width='5' height='5' fill='%230B1220'/%3E%3C/svg%3E">
+
 <link rel="stylesheet" href="styles/tokens.css">
 <link rel="stylesheet" href="styles/base.css">
 <link rel="stylesheet" href="styles/layout.css">
@@ -20,23 +21,28 @@
 <body>
 <header class="site-header">
 <div class="container nav-wrap">
-<a class="brand" href="#top"><img data-photo="ai:fb978b6a-8afc-4526-a11d-3a7c3f8d233d/cb67b5f6-edd0-4cce-951b-dda4de4c177d.webp" alt="شعار سوقنا"><span>سوقنا</span></a>
-<nav class="nav" id="site-nav" aria-label="التنقل الرئيسي">
-<a href="#features">المزايا</a><a href="#stores">المتاجر</a><a href="#products">المنتجات</a><a href="#themes">التصاميم</a><a href="#pricing">الباقات</a><a href="#faq">الأسئلة</a>
+<a class="brand" href="#top" data-go-home><img data-photo="ai:fb978b6a-8afc-4526-a11d-3a7c3f8d233d/cb67b5f6-edd0-4cce-951b-dda4de4c177d.webp" alt="شعار سوقنا"><span>سوقنا</span></a>
+<nav class="nav market-nav" id="site-nav" aria-label="التنقل الرئيسي">
+<a href="#features">المزايا</a><a href="#stores">المتاجر</a><a href="#products">المنتجات</a><a href="#themes">التصاميم</a><a href="#pricing">الباقات</a><a href="#faq">الأسئلة</a><a href="#join" data-open-join>انضم كتاجر</a>
 </nav>
+<a class="btn btn-outline btn-small back-market" href="#top" data-go-home><i data-icon="arrow-right" aria-hidden="true"></i> العودة للسوق</a>
 <div class="nav-actions">
 <button type="button" class="icon-btn" data-theme-toggle aria-label="تبديل الوضع الداكن والفاتح"><i data-icon="moon" aria-hidden="true"></i></button>
-<a class="btn btn-primary" href="#join">انضم كتاجر <i data-icon="arrow-left" aria-hidden="true"></i></a>
-<button class="icon-btn menu-button" type="button" id="menu-button" aria-label="فتح القائمة" aria-controls="site-nav" aria-expanded="false"><i data-icon="menu" aria-hidden="true"></i></button>
-</div></div>
+<a class="btn btn-primary market-action" href="#join" data-open-join>انضم كتاجر <i data-icon="arrow-left" aria-hidden="true"></i></a>
+<button class="icon-btn menu-button market-nav" type="button" id="menu-button" aria-label="فتح القائمة" aria-controls="site-nav" aria-expanded="false"><i data-icon="menu" aria-hidden="true"></i></button>
+</div>
+</div>
 </header>
+
 <main id="top">
+<div data-view="market" class="active">
 <section class="hero">
 <div class="container hero-grid">
-<div><p class="eyebrow">مساحة واحدة للتجار والمتسوقين</p><h1>كل حكاية تجارة، تبدأ من <em>سوقنا</em></h1><p class="lead">اكتشف متاجر ومنتجات مختارة في مكان واحد، أو قدّم طلب انضمام لتبدأ حكاية متجرك بهوية تعبّر عنك.</p><div class="hero-actions"><a class="btn btn-primary" href="#stores">اكتشف المتاجر <i data-icon="arrow-left" aria-hidden="true"></i></a><a class="btn btn-outline" href="#join">انضم كتاجر</a></div><div class="hero-note"><span>متاجر متنوعة</span><span>منتجات في مكان واحد</span><span>هوية عربية معاصرة</span></div></div>
+<div><p class="eyebrow">مساحة واحدة للتجار والمتسوقين</p><h1>كل حكاية تجارة، تبدأ من <em>سوقنا</em></h1><p class="lead">اكتشف متاجر ومنتجات مختارة في مكان واحد، أو قدّم طلب انضمام لتبدأ حكاية متجرك بهوية تعبّر عنك.</p><div class="hero-actions"><a class="btn btn-primary" href="#stores">اكتشف المتاجر <i data-icon="arrow-left" aria-hidden="true"></i></a><a class="btn btn-outline" href="#join" data-open-join>انضم كتاجر</a></div><div class="hero-note"><span>متاجر متنوعة</span><span>منتجات في مكان واحد</span><span>هوية عربية معاصرة</span></div></div>
 <div class="hero-scene"><div class="photo hero-image"><img data-photo="perfume-glass" alt="مجموعة عطور أنيقة"></div><div class="scene-label"><b>متجر رونق</b><span>عطور بطابع عربي</span></div><div class="scene-card"><div class="photo"><img data-photo="perfume-oud" alt="عطر عود ملكي"></div><div><b>عطر عود ملكي</b><small>349 ر.س · سعر مثال</small></div></div></div>
 </div>
 </section>
+
 <section id="features" class="features">
 <div class="container"><div class="section-head"><div><p class="eyebrow">فكرة سوقنا</p><h2>مكان واحد، وفرص كثيرة</h2><p>تجربة تجمع عرض المتاجر والمنتجات، مع مساحة واضحة لانضمام التجار.</p></div></div>
 <div class="features-grid">
@@ -45,6 +51,7 @@
 <article class="feature"><span data-icon-style="duo"><i data-icon="handshake" aria-hidden="true"></i></span><h3>انضم إلى السوق</h3><p>اختر باقة مناسبة وأرسل بيانات متجرك من النموذج.</p><div class="mini-list"><span>اسم المتجر <b>هويتك</b></span><span>النشاط <b>اختيارك</b></span><span>الباقة <b>حسب احتياجك</b></span></div></article>
 </div></div>
 </section>
+
 <section id="stores">
 <div class="container"><div class="section-head"><div><p class="eyebrow">اكتشف السوق</p><h2>متاجر تستحق الاكتشاف</h2><p>أمثلة لمتاجر متنوعة؛ اختر متجرًا لعرض منتجاته أدناه.</p></div><a class="btn btn-outline" href="#products">كل المنتجات</a></div>
 <div class="tools"><label for="stores-search">البحث عن متجر</label><input id="stores-search" type="search" placeholder="اسم المتجر أو النشاط"><label for="store-category">التصنيف</label><select id="store-category"><option value="all">كل التصنيفات</option><option value="عطور">عطور</option><option value="أزياء">أزياء</option><option value="قهوة">قهوة</option></select></div>
@@ -54,6 +61,7 @@
 <article class="store-card" data-store-name="دار القهوة" data-category="قهوة"><div class="photo"><img data-photo="coffee-beans" alt="بن دار القهوة"></div><div class="store-info"><span class="eyebrow">قهوة</span><h3>دار القهوة</h3><p>بن مختص وأدوات للحظاتك اليومية.</p><button class="btn btn-outline store-select" type="button" data-store="دار القهوة">عرض المنتجات</button></div></article>
 <p class="empty" id="stores-empty" hidden>لا توجد متاجر تطابق البحث. جرّب كلمة أو تصنيفًا آخر.</p></div></div>
 </section>
+
 <section id="products" class="products">
 <div class="container"><div class="section-head"><div><p class="eyebrow">من متاجر السوق</p><h2>تفاصيل تجد ما يشبهك</h2><p>المنتجات والأسعار التالية أمثلة قابلة للتعديل.</p></div><label for="product-store-filter">عرض منتجات متجر: <select id="product-store-filter"><option value="all">كل المتاجر</option><option value="رونق">رونق</option><option value="بيت النورة">بيت النورة</option><option value="دار القهوة">دار القهوة</option></select></label></div>
 <div class="product-grid" id="products-grid">
@@ -65,20 +73,37 @@
 <article class="product-card" data-store="دار القهوة"><div class="photo"><img data-photo="coffee-latte" alt="طقم أكواب قهوة"></div><div class="product-info"><small>دار القهوة · أدوات</small><h3>طقم أكواب قهوة</h3><span class="price">129 ر.س</span><button type="button" class="btn btn-outline choose-product" data-product="أكواب">اختر المنتج</button></div></article>
 <p class="empty" id="products-empty" hidden>لا توجد منتجات لهذا المتجر حاليًا.</p></div></div>
 </section>
-<section id="themes"><div class="container themes-layout"><div><p class="eyebrow">مساحة لعلامتك</p><h2>هوية تتحدث عن متجرك</h2><p class="lead">استعرض أفكارًا لعرض منتجاتك بطابع يناسب نشاطك. هذه معاينات للتصميم وليست متاجر منشأة.</p><div class="theme-tabs" role="group" aria-label="معاينات تصميم المتجر"><button class="btn btn-outline btn-small" type="button" data-preview="perfume" aria-pressed="true">عطور</button><button class="btn btn-outline btn-small" type="button" data-preview="fashion" aria-pressed="false">أزياء</button><button class="btn btn-outline btn-small" type="button" data-preview="coffee" aria-pressed="false">قهوة</button></div></div><div class="theme-preview"><div class="theme-window"><div class="theme-bar"><b id="preview-store">رونق</b><span>الرئيسية &nbsp; المنتجات</span></div><div class="theme-inner"><div class="theme-copy"><small>مختارات المتجر</small><h3 id="preview-title">عطور تترك أثرًا</h3><p id="preview-description">تفاصيل شرقية بروح معاصرة.</p><strong id="preview-price">349 ر.س</strong></div><div class="photo"><img id="preview-image" data-photo="perfume-oud" alt="عطر عود ملكي"></div></div></div></div></div></section>
-<section id="integrations" class="steps-section"><div class="container"><div class="section-head"><div><p class="eyebrow">رحلة الانضمام</p><h2>من فكرتك إلى حضورك في السوق</h2><p>ابدأ بإرسال بياناتك؛ تجهيز المتاجر وإدارتها يحتاجان تنفيذًا لاحقًا.</p></div></div><ol class="dp-steps" data-steps-layout="timeline"><li class="dp-step"><div class="dp-step-head"><span data-icon-style="orbit" data-icon-size="sm"><i data-icon="notebook-pen" aria-hidden="true"></i></span><span class="dp-step-num">01</span></div><div class="dp-step-body"><h3>أنشئ حسابك</h3><p>أكد بريدك وأدخل بياناتك.</p></div></li><li class="dp-step"><div class="dp-step-head"><span data-icon-style="orbit" data-icon-size="sm"><i data-icon="layers" aria-hidden="true"></i></span><span class="dp-step-num">02</span></div><div class="dp-step-body"><h3>جهّز طلبك</h3><p>أضف بيانات المتجر واختر الباقة.</p></div></li><li class="dp-step"><div class="dp-step-head"><span data-icon-style="orbit" data-icon-size="sm"><i data-icon="send" aria-hidden="true"></i></span><span class="dp-step-num">03</span></div><div class="dp-step-body"><h3>أرسل للمراجعة</h3><p>راجع بياناتك وأرسل طلب الانضمام.</p></div></li></ol></div></section>
-<section id="pricing"><div class="container"><div class="section-head"><div><p class="eyebrow">باقات التجار</p><h2>اختر ما يناسب بداية رحلتك</h2><p>أسماء الباقات وأسعارها أمثلة للتعديل، وليست اشتراكات مفعّلة.</p></div></div>
+
+<section id="themes">
+<div class="container themes-layout"><div><p class="eyebrow">مساحة لعلامتك</p><h2>هوية تتحدث عن متجرك</h2><p class="lead">استعرض أفكارًا لعرض منتجاتك بطابع يناسب نشاطك. هذه معاينات للتصميم وليست متاجر منشأة.</p><div class="theme-tabs" role="group" aria-label="معاينات تصميم المتجر"><button class="btn btn-outline btn-small" type="button" data-preview="perfume" aria-pressed="true">عطور</button><button class="btn btn-outline btn-small" type="button" data-preview="fashion" aria-pressed="false">أزياء</button><button class="btn btn-outline btn-small" type="button" data-preview="coffee" aria-pressed="false">قهوة</button></div></div><div class="theme-preview"><div class="theme-window"><div class="theme-bar"><b id="preview-store">رونق</b><span>الرئيسية &nbsp; المنتجات</span></div><div class="theme-inner"><div class="theme-copy"><small>مختارات المتجر</small><h3 id="preview-title">عطور تترك أثرًا</h3><p id="preview-description">تفاصيل شرقية بروح معاصرة.</p><strong id="preview-price">349 ر.س</strong></div><div class="photo"><img id="preview-image" data-photo="perfume-oud" alt="عطر عود ملكي"></div></div></div></div></div>
+</section>
+
+<section id="integrations" class="steps-section">
+<div class="container"><div class="section-head"><div><p class="eyebrow">رحلة الانضمام</p><h2>من فكرتك إلى حضورك في السوق</h2><p>ابدأ بإرسال بياناتك؛ تجهيز المتاجر وإدارتها يحتاجان تنفيذًا لاحقًا.</p></div></div><ol class="dp-steps" data-steps-layout="timeline"><li class="dp-step"><div class="dp-step-head"><span data-icon-style="orbit" data-icon-size="sm"><i data-icon="notebook-pen" aria-hidden="true"></i></span><span class="dp-step-num">01</span></div><div class="dp-step-body"><h3>أنشئ حسابك</h3><p>أكد بريدك وأدخل بياناتك.</p></div></li><li class="dp-step"><div class="dp-step-head"><span data-icon-style="orbit" data-icon-size="sm"><i data-icon="layers" aria-hidden="true"></i></span><span class="dp-step-num">02</span></div><div class="dp-step-body"><h3>جهّز طلبك</h3><p>أضف بيانات المتجر واختر الباقة.</p></div></li><li class="dp-step"><div class="dp-step-head"><span data-icon-style="orbit" data-icon-size="sm"><i data-icon="send" aria-hidden="true"></i></span><span class="dp-step-num">03</span></div><div class="dp-step-body"><h3>أرسل للمراجعة</h3><p>راجع بياناتك وأرسل طلب الانضمام.</p></div></li></ol></div>
+</section>
+
+<section id="pricing">
+<div class="container"><div class="section-head"><div><p class="eyebrow">باقات التجار</p><h2>اختر ما يناسب بداية رحلتك</h2><p>أسماء الباقات وأسعارها أمثلة للتعديل، وليست اشتراكات مفعّلة.</p></div></div>
 <div class="dp-billing-wrap"><div class="dp-billing" role="group" aria-label="دورة الاشتراك"><button type="button" data-billing="monthly" aria-pressed="true">اشتراك شهري</button><button type="button" data-billing="yearly" aria-pressed="false">اشتراك سنوي <span class="dp-save">دفع سنوي</span></button></div></div>
 <div class="dp-plans" data-plan-layout="cards">
 <article class="dp-plan"><span data-icon-style="seal" data-icon-size="lg"><i data-icon="store" aria-hidden="true"></i></span><header><h3>الانطلاقة</h3><p>لبداية مشروعك</p></header><div class="dp-price" data-monthly="0" data-yearly="0" data-monthly-unit="ر.س / شهريًا" data-yearly-unit="ر.س / شهريًا"><strong>0</strong><span>ر.س / شهريًا</span></div><ul><li><i data-icon="check" aria-hidden="true"></i>عرض أساسي للمتجر</li><li><i data-icon="check" aria-hidden="true"></i>واجهة عربية</li></ul><button class="dp-action plan-choice" type="button" data-plan="الانطلاقة">اختر الباقة</button></article>
 <article class="dp-plan" data-featured><span class="dp-badge">خيار مقترح</span><span data-icon-style="seal" data-icon-size="lg"><i data-icon="layers" aria-hidden="true"></i></span><header><h3>النمو</h3><p>للتوسع في عرض المنتجات</p></header><div class="dp-price" data-monthly="99" data-yearly="99" data-monthly-unit="ر.س / شهريًا" data-yearly-unit="ر.س / شهريًا، يُدفع سنويًا"><strong>99</strong><span>ر.س / شهريًا</span></div><ul><li><i data-icon="check" aria-hidden="true"></i>عرض المتجر والمنتجات</li><li><i data-icon="check" aria-hidden="true"></i>مساحة لهوية المتجر</li></ul><button class="dp-action plan-choice" type="button" data-plan="النمو">اختر الباقة</button></article>
 <article class="dp-plan"><span data-icon-style="seal" data-icon-size="lg"><i data-icon="building-2" aria-hidden="true"></i></span><header><h3>المؤسسات</h3><p>للعلامات ذات الاحتياجات الأوسع</p></header><div class="dp-price" data-monthly="299" data-yearly="299" data-monthly-unit="ر.س / شهريًا" data-yearly-unit="ر.س / شهريًا، يُدفع سنويًا"><strong>299</strong><span>ر.س / شهريًا</span></div><ul><li><i data-icon="check" aria-hidden="true"></i>عرض مخصص للعلامة</li><li><i data-icon="check" aria-hidden="true"></i>احتياجات تُحدّد عند التجهيز</li></ul><button class="dp-action plan-choice" type="button" data-plan="المؤسسات">اختر الباقة</button></article>
-</div></div></section>
-<section id="order"><div class="container"><div class="section-head"><div><p class="eyebrow">طلب منتج</p><h2>اختر منتجك وأرسل طلبك</h2><p>المنتجات أمثلة، ولا يوجد توجيه آلي للطلبات إلى التجار.</p></div></div><form id="order-form" class="wizard-panel" style="max-width:640px" novalidate><div class="field"><label for="order-product">المنتج</label><select id="order-product"><option value="">اختر منتجًا</option><option value="عود">رونق — عطر عود ملكي — 349 ر.س</option><option value="مسك">رونق — دهن مسك فاخر — 289 ر.س</option><option value="عباية">بيت النورة — عباية كتان — 459 ر.س</option><option value="حقيبة">بيت النورة — حقيبة جلد طبيعي — 529 ر.س</option><option value="بن">دار القهوة — بن قهوة مختصة — 89 ر.س</option><option value="أكواب">دار القهوة — طقم أكواب قهوة — 129 ر.س</option></select><span class="error" id="order-product-error"></span></div><div class="form-grid"><div class="field"><label for="order-name">الاسم</label><input id="order-name" maxlength="60" autocomplete="name"><span class="error" id="order-name-error"></span></div><div class="field"><label for="order-phone">رقم التواصل</label><input id="order-phone" type="tel" maxlength="20" autocomplete="tel"><span class="error" id="order-phone-error"></span></div></div><button class="btn btn-primary" type="submit">حفظ الطلب</button><p class="status-msg" id="order-status" role="status"></p></form></div></section>
+</div></div>
+</section>
 
-<section id="join" class="join-section">
+<section id="order">
+<div class="container"><div class="section-head"><div><p class="eyebrow">طلب منتج</p><h2>اختر منتجك وأرسل طلبك</h2><p>المنتجات أمثلة، ولا يوجد توجيه آلي للطلبات إلى التجار.</p></div></div><form id="order-form" class="wizard-panel" style="max-width:640px" novalidate><div class="field"><label for="order-product">المنتج</label><select id="order-product"><option value="">اختر منتجًا</option><option value="عود">رونق — عطر عود ملكي — 349 ر.س</option><option value="مسك">رونق — دهن مسك فاخر — 289 ر.س</option><option value="عباية">بيت النورة — عباية كتان — 459 ر.س</option><option value="حقيبة">بيت النورة — حقيبة جلد طبيعي — 529 ر.س</option><option value="بن">دار القهوة — بن قهوة مختصة — 89 ر.س</option><option value="أكواب">دار القهوة — طقم أكواب قهوة — 129 ر.س</option></select><span class="error" id="order-product-error"></span></div><div class="form-grid"><div class="field"><label for="order-name">الاسم</label><input id="order-name" maxlength="60" autocomplete="name"><span class="error" id="order-name-error"></span></div><div class="field"><label for="order-phone">رقم التواصل</label><input id="order-phone" type="tel" maxlength="20" autocomplete="tel"><span class="error" id="order-phone-error"></span></div></div><button class="btn btn-primary" type="submit">حفظ الطلب</button><p class="status-msg" id="order-status" role="status"></p></form></div>
+</section>
+
+<section id="faq">
+<div class="container"><div class="section-head"><div><p class="eyebrow">معلومات تهمك</p><h2>أسئلة شائعة</h2></div></div><div class="faq-list"><details><summary>كيف أقدّم طلب انضمام؟</summary><p>أنشئ حسابك وأكد بريدك، ثم أكمل البيانات واختر باقة وأرسل الطلب.</p></details><details><summary>هل المتاجر والمنتجات حقيقية؟</summary><p>المعروض حاليًا أمثلة قابلة للاستبدال ببيانات متاجرك ومنتجاتك الفعلية.</p></details><details><summary>هل يُنشأ متجر للتاجر تلقائيًا؟</summary><p>لا، إنشاء المتاجر وتفعيل لوحة التاجر بعد الموافقة يحتاجان تطويرًا وربطًا فعليًا.</p></details><details><summary>هل الدفع والشحن مفعّلان؟</summary><p>لا، يحتاج تفعيل الدفع والشحن إلى ربط خاص بالخدمات المناسبة.</p></details></div></div>
+</section>
+</div>
+
+<section id="join" class="join-page" data-view="join">
 <div class="container">
-<div class="join-intro"><p class="eyebrow">انضم إلى سوقنا</p><h2>خطوتك الأولى نحو متجرك</h2><p class="lead">أكمل مراحل الانضمام، ثم راجع بياناتك وأرسل طلبك إلى إدارة المنصة.</p></div>
+<div class="join-intro"><p class="eyebrow">انضم إلى سوقنا</p><h1>خطوتك الأولى نحو متجرك</h1><p class="lead">أكمل مراحل الانضمام، ثم راجع بياناتك وأرسل طلبك إلى إدارة المنصة.</p></div>
 <div class="wizard" id="wizard">
 <div class="wizard-top"><strong id="progress-title">حساب التاجر</strong><span id="progress-count">المرحلة 1 من 6</span></div>
 <div class="progress-line" role="progressbar" id="progress-bar" aria-label="تقدم طلب الانضمام" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1"><span id="progress-fill"></span></div>
@@ -92,82 +117,85 @@
 </ol>
 <form id="join-form" class="wizard-panel" novalidate>
 <div class="wizard-step active" data-step="0">
-<h3>حساب التاجر</h3><p class="step-description">أنشئ حسابك وأكد بريدك قبل متابعة طلب الانضمام.</p>
+<h2>حساب التاجر</h2><p class="step-description">أنشئ حسابك وأكد بريدك قبل متابعة طلب الانضمام.</p>
 <div class="form-grid">
 <div class="field"><label for="join-owner">الاسم الكامل</label><input id="join-owner" name="owner" maxlength="60" autocomplete="name"><span class="error" id="join-owner-error"></span></div>
 <div class="field"><label for="join-phone">رقم الجوال</label><input id="join-phone" name="phone" type="tel" maxlength="20" autocomplete="tel" inputmode="tel"><span class="error" id="join-phone-error"></span></div>
 <div class="field"><label for="join-email">البريد الإلكتروني</label><input id="join-email" name="email" type="email" maxlength="254" autocomplete="email" dir="ltr"><span class="error" id="join-email-error"></span></div>
 <div class="field"><label for="join-password">كلمة المرور</label><input id="join-password" type="password" minlength="8" maxlength="128" autocomplete="new-password" dir="ltr"><span class="error" id="join-password-error"></span></div>
 </div>
-<div class="auth-box">
-<p id="auth-state" class="status-msg" role="status">لديك حساب؟ أدخل البريد وكلمة المرور ثم سجّل الدخول.</p>
-<div class="auth-row"><button type="button" class="btn btn-primary btn-small" id="signup-button">إنشاء الحساب</button><button type="button" class="btn btn-outline btn-small" id="signin-button">تسجيل الدخول</button></div>
-<div id="verify-box" hidden><div class="field"><label for="verify-code">رمز تأكيد البريد</label><input id="verify-code" inputmode="numeric" maxlength="6" autocomplete="one-time-code" dir="ltr"><span class="error" id="verify-code-error"></span></div><div class="auth-row"><button type="button" class="btn btn-primary btn-small" id="verify-button">تأكيد البريد</button><button type="button" class="btn btn-outline btn-small" id="resend-button">إعادة إرسال الرمز</button></div></div>
-</div>
+<div class="auth-box"><p id="auth-state" class="status-msg" role="status">لديك حساب؟ أدخل البريد وكلمة المرور ثم سجّل الدخول.</p><div class="auth-row"><button type="button" class="btn btn-primary btn-small" id="signup-button">إنشاء الحساب</button><button type="button" class="btn btn-outline btn-small" id="signin-button">تسجيل الدخول</button></div>
+<div id="verify-box" hidden><div class="field"><label for="verify-code">رمز تأكيد البريد</label><input id="verify-code" inputmode="numeric" maxlength="6" autocomplete="one-time-code" dir="ltr"><span class="error" id="verify-code-error"></span></div><div class="auth-row"><button type="button" class="btn btn-primary btn-small" id="verify-button">تأكيد البريد</button><button type="button" class="btn btn-outline btn-small" id="resend-button">إعادة إرسال الرمز</button></div></div></div>
 <p class="notice">إنشاء الحساب لا يعني قبول طلب الانضمام أو تفعيل متجر.</p>
 </div>
+
 <div class="wizard-step" data-step="1">
-<h3>معلومات المتجر</h3><p class="step-description">أخبرنا كيف تريد تقديم متجرك للزوار.</p>
+<h2>معلومات المتجر</h2><p class="step-description">أخبرنا كيف تريد تقديم متجرك للزوار.</p>
 <div class="form-grid">
 <div class="field"><label for="join-store-name">اسم المتجر</label><input id="join-store-name" name="store" maxlength="60"><span class="error" id="join-store-name-error"></span></div>
 <div class="field"><label for="join-link">اسم الرابط المطلوب</label><input id="join-link" name="link" maxlength="40" dir="ltr" placeholder="my-store"><span class="error" id="join-link-error"></span></div>
 <div class="field"><label for="join-activity">نوع النشاط</label><select id="join-activity" name="activity"><option value="">اختر نوع النشاط</option><option>بيع منتجات</option><option>خدمات</option><option>منتجات رقمية</option><option>نشاط آخر</option></select><span class="error" id="join-activity-error"></span></div>
 <div class="field"><label for="join-category">التصنيف</label><select id="join-category" name="category"><option value="">اختر التصنيف</option><option>عطور وعناية</option><option>أزياء</option><option>قهوة</option><option>تقنية</option><option>مجوهرات</option><option>أخرى</option></select><span class="error" id="join-category-error"></span></div>
+</div><p class="notice">اسم الرابط مطلوب للمراجعة؛ توفره وإنشاء الرابط الفعلي يحتاجان ربطًا إضافيًا.</p>
 </div>
-<p class="notice">اسم الرابط مطلوب للمراجعة؛ توفره وإنشاء الرابط الفعلي يحتاجان ربطًا إضافيًا.</p>
-</div>
+
 <div class="wizard-step" data-step="2">
-<h3>معلومات النشاط التجاري</h3><p class="step-description">أضف بيانات المؤسسة كما تريد إرسالها للمراجعة.</p>
+<h2>معلومات النشاط التجاري</h2><p class="step-description">أضف بيانات المؤسسة كما تريد إرسالها للمراجعة.</p>
 <div class="form-grid">
 <div class="field"><label for="business-name">اسم المؤسسة</label><input id="business-name" name="business" maxlength="100"><span class="error" id="business-name-error"></span></div>
 <div class="field"><label for="business-reg">رقم السجل التجاري</label><input id="business-reg" name="registration" maxlength="30" dir="ltr"><span class="error" id="business-reg-error"></span></div>
+</div><p class="notice">رفع المستندات غير متاح حاليًا. يحتاج تحديد المستندات المطلوبة واستقبالها إلى تجهيز خدمة رفع آمنة قبل إكمال المراجعة.</p>
 </div>
-<p class="notice">رفع المستندات غير متاح حاليًا. يحتاج تحديد المستندات المطلوبة واستقبالها إلى تجهيز خدمة رفع آمنة قبل إكمال المراجعة.</p>
-</div>
+
 <div class="wizard-step" data-step="3">
-<h3>اختر باقتك</h3><p class="step-description">قارن الخيارات واختر الأنسب. الأسعار والمزايا أدناه أمثلة قابلة للتعديل.</p>
+<h2>اختر باقتك</h2><p class="step-description">قارن الخيارات واختر الأنسب. الأسعار والمزايا أدناه أمثلة قابلة للتعديل.</p>
 <div class="plan-options">
 <label class="plan-option"><input type="radio" name="plan" value="الانطلاقة"><strong>الانطلاقة</strong><span class="plan-price">0 ر.س</span><small>شهريًا</small><small>عرض أساسي وواجهة عربية.</small></label>
-<label class="plan-option arch"><input type="radio" name="plan" value="النمو"><strong>النمو · خيار مقترح</strong><span class="plan-price">99 ر.س</span><small>شهريًا</small><small>عرض المتجر والمنتجات ومساحة للهوية.</small></label>
+<label class="plan-option"><input type="radio" name="plan" value="النمو"><strong>النمو · خيار مقترح</strong><span class="plan-price">99 ر.س</span><small>شهريًا</small><small>عرض المتجر والمنتجات ومساحة للهوية.</small></label>
 <label class="plan-option"><input type="radio" name="plan" value="المؤسسات"><strong>المؤسسات</strong><span class="plan-price">299 ر.س</span><small>شهريًا</small><small>عرض مخصص واحتياجات تُحدد عند التجهيز.</small></label>
 </div><span class="error" id="join-plan-error"></span>
 <div class="compare-wrap"><table class="compare"><caption>مقارنة موجزة بين الباقات</caption><thead><tr><th>الميزة</th><th>الانطلاقة</th><th>النمو</th><th>المؤسسات</th></tr></thead><tbody><tr><th>واجهة عربية</th><td>نعم</td><td>نعم</td><td>نعم</td></tr><tr><th>مساحة لهوية المتجر</th><td>أساسية</td><td>موسعة</td><td>مخصصة</td></tr><tr><th>المنتجات</th><td>عرض أساسي</td><td>عرض موسع</td><td>حسب التجهيز</td></tr></tbody></table></div>
 </div>
+
 <div class="wizard-step" data-step="4">
-<h3>راجع بياناتك</h3><p class="step-description">تأكد من بياناتك، ويمكنك العودة لأي مرحلة لتعديلها.</p>
-<div class="review-group arch"><div class="review-head"><strong>حساب التاجر</strong><button type="button" class="btn btn-outline btn-small edit-step" data-target="0">تعديل</button></div><dl class="review-list"><div><dt>الاسم</dt><dd id="review-owner">—</dd></div><div><dt>البريد</dt><dd id="review-email">—</dd></div><div><dt>الجوال</dt><dd id="review-phone">—</dd></div></dl></div>
-<div class="review-group arch"><div class="review-head"><strong>المتجر</strong><button type="button" class="btn btn-outline btn-small edit-step" data-target="1">تعديل</button></div><dl class="review-list"><div><dt>اسم المتجر</dt><dd id="review-store">—</dd></div><div><dt>اسم الرابط</dt><dd id="review-link">—</dd></div><div><dt>نوع النشاط</dt><dd id="review-activity">—</dd></div><div><dt>التصنيف</dt><dd id="review-category">—</dd></div></dl></div>
-<div class="review-group arch"><div class="review-head"><strong>النشاط التجاري</strong><button type="button" class="btn btn-outline btn-small edit-step" data-target="2">تعديل</button></div><dl class="review-list"><div><dt>المؤسسة</dt><dd id="review-business">—</dd></div><div><dt>السجل التجاري</dt><dd id="review-registration">—</dd></div></dl></div>
-<div class="review-group arch"><div class="review-head"><strong>الباقة</strong><button type="button" class="btn btn-outline btn-small edit-step" data-target="3">تعديل</button></div><dl class="review-list"><div><dt>الباقة المختارة</dt><dd id="review-plan">—</dd></div></dl></div>
+<h2>راجع بياناتك</h2><p class="step-description">تأكد من بياناتك، ويمكنك العودة لأي مرحلة لتعديلها.</p>
+<div class="review-group"><div class="review-head"><strong>حساب التاجر</strong><button type="button" class="btn btn-outline btn-small edit-step" data-target="0">تعديل</button></div><dl class="review-list"><div><dt>الاسم</dt><dd id="review-owner">—</dd></div><div><dt>البريد</dt><dd id="review-email">—</dd></div><div><dt>الجوال</dt><dd id="review-phone">—</dd></div></dl></div>
+<div class="review-group"><div class="review-head"><strong>المتجر</strong><button type="button" class="btn btn-outline btn-small edit-step" data-target="1">تعديل</button></div><dl class="review-list"><div><dt>اسم المتجر</dt><dd id="review-store">—</dd></div><div><dt>اسم الرابط</dt><dd id="review-link">—</dd></div><div><dt>نوع النشاط</dt><dd id="review-activity">—</dd></div><div><dt>التصنيف</dt><dd id="review-category">—</dd></div></dl></div>
+<div class="review-group"><div class="review-head"><strong>النشاط التجاري</strong><button type="button" class="btn btn-outline btn-small edit-step" data-target="2">تعديل</button></div><dl class="review-list"><div><dt>المؤسسة</dt><dd id="review-business">—</dd></div><div><dt>السجل التجاري</dt><dd id="review-registration">—</dd></div></dl></div>
+<div class="review-group"><div class="review-head"><strong>الباقة</strong><button type="button" class="btn btn-outline btn-small edit-step" data-target="3">تعديل</button></div><dl class="review-list"><div><dt>الباقة المختارة</dt><dd id="review-plan">—</dd></div></dl></div>
 <p class="notice">كلمة المرور لا تُعرض في المراجعة ولا تُحفظ ضمن الطلب.</p>
 </div>
+
 <div class="wizard-step" data-step="5">
-<h3>إرسال طلب الانضمام</h3><p class="step-description">بعد الإرسال يُحفظ الطلب لصاحب الموقع ويمكنك الاطلاع على حالته المسجلة.</p>
+<h2>إرسال طلب الانضمام</h2><p class="step-description">بعد الإرسال يُحفظ الطلب لصاحب الموقع ويمكنك الاطلاع على حالته المسجلة.</p>
 <p class="notice">الموافقة والرفض وطلب التعديل وتفعيل لوحة متجر التاجر ليست موصولة آليًا في هذه النسخة. رفع المستندات يحتاج خدمة مستقلة.</p>
 <button type="submit" class="btn btn-primary" id="join-submit" style="margin-top:20px">إرسال الطلب للإدارة <i data-icon="send" aria-hidden="true"></i></button>
 <p class="status-msg" id="join-status" role="status" aria-live="polite"></p>
 </div>
+
 <div class="wizard-actions"><button class="btn btn-outline" id="wizard-back" type="button" hidden>السابق</button><button class="btn btn-primary" id="wizard-next" type="button">التالي <i data-icon="arrow-left" aria-hidden="true"></i></button></div>
 <p class="status-msg" id="draft-status" role="status" aria-live="polite">يبدأ الحفظ التلقائي بعد تسجيل الدخول وتأكيد البريد.</p>
-<div class="account-status">
-<h3>حالة طلب الانضمام</h3><p class="status-msg" id="application-status" role="status">سجّل الدخول لعرض حالة آخر طلب محفوظ.</p>
-<div class="account-actions"><button type="button" class="btn btn-outline btn-small" id="refresh-status">تحديث الحالة</button><button type="button" class="btn btn-outline btn-small" id="signout-button" hidden>تسجيل الخروج</button></div>
-</div>
+<div class="account-status"><h3>حالة طلب الانضمام</h3><p class="status-msg" id="application-status" role="status">سجّل الدخول لعرض حالة آخر طلب محفوظ.</p><div class="account-actions"><button type="button" class="btn btn-outline btn-small" id="refresh-status">تحديث الحالة</button><button type="button" class="btn btn-outline btn-small" id="signout-button" hidden>تسجيل الخروج</button></div></div>
 </form>
 <div class="wizard-foot"><i data-icon="shield-check" aria-hidden="true"></i><span>تُحفظ المسودة في حسابك بعد تأكيد البريد، دون كلمة المرور.</span></div>
 </div></div>
 </section>
-
-<section id="faq"><div class="container"><div class="section-head"><div><p class="eyebrow">معلومات تهمك</p><h2>أسئلة شائعة</h2></div></div><div class="faq-list"><details><summary>كيف أقدّم طلب انضمام؟</summary><p>أنشئ حسابك وأكد بريدك، ثم أكمل البيانات واختر باقة وأرسل الطلب.</p></details><details><summary>هل المتاجر والمنتجات حقيقية؟</summary><p>المعروض حاليًا أمثلة قابلة للاستبدال ببيانات متاجرك ومنتجاتك الفعلية.</p></details><details><summary>هل يُنشأ متجر للتاجر تلقائيًا؟</summary><p>لا، إنشاء المتاجر وتفعيل لوحة التاجر بعد الموافقة يحتاجان تطويرًا وربطًا فعليًا.</p></details><details><summary>هل الدفع والشحن مفعّلان؟</summary><p>لا، يحتاج تفعيل الدفع والشحن إلى ربط خاص بالخدمات المناسبة.</p></details></div></div></section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-grid"><div><a class="brand" href="#top"><img data-photo="ai:fb978b6a-8afc-4526-a11d-3a7c3f8d233d/cb67b5f6-edd0-4cce-951b-dda4de4c177d.webp" alt="شعار سوقنا"><span>سوقنا</span></a><p>مساحة عربية تجمع المتاجر ومنتجاتها في تجربة واحدة.</p></div><div><h3>اكتشف</h3><div class="footer-links"><a href="#stores">المتاجر</a><a href="#products">المنتجات</a><a href="#order">طلب منتج</a></div></div><div><h3>للتجار</h3><div class="footer-links"><a href="#pricing">الباقات</a><a href="#join">انضم كتاجر</a><a href="#faq">الأسئلة الشائعة</a></div></div></div><div class="copyright">سوقنا — جميع الحقوق محفوظة. <button type="button" data-admin-open hidden>لوحة الإدارة</button></div></div></footer>
+
+<footer class="footer market-footer"><div class="container"><div class="footer-grid"><div><a class="brand" href="#top" data-go-home><img data-photo="ai:fb978b6a-8afc-4526-a11d-3a7c3f8d233d/cb67b5f6-edd0-4cce-951b-dda4de4c177d.webp" alt="شعار سوقنا"><span>سوقنا</span></a><p>مساحة عربية تجمع المتاجر ومنتجاتها في تجربة واحدة.</p></div><div><h3>اكتشف</h3><div class="footer-links"><a href="#stores">المتاجر</a><a href="#products">المنتجات</a><a href="#order">طلب منتج</a></div></div><div><h3>للتجار</h3><div class="footer-links"><a href="#pricing">الباقات</a><a href="#join" data-open-join>انضم كتاجر</a><a href="#faq">الأسئلة الشائعة</a></div></div></div><div class="copyright">سوقنا — جميع الحقوق محفوظة. <button type="button" data-admin-open hidden>لوحة الإدارة</button></div></div></footer>
 
 <script src="scripts/navigation.js"></script>
+
 <script src="scripts/market.js"></script>
+
 <script src="scripts/themes.js"></script>
+
 <script src="scripts/order.js"></script>
+
 <script src="scripts/wizard.js"></script>
+
 <script src="scripts/app.js"></script>
+
 <div data-admin-panel data-admin-kit hidden data-brand="سوقنا" data-orders-label="طلبات انضمام التجار" data-order-label="طلب انضمام" data-catalog-label="المتاجر" data-item-label="متجر" data-people-label="التجار" data-person-label="التاجر" data-catalog="catalog_items" data-no-price></div>
 </body>
 </html>
