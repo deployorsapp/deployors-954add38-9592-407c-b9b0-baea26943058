@@ -1,2 +1,0 @@
-
-.join-section{background:var(--surface)}.join-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}.join-copy{position:sticky;top:112px}.join-copy .lead{margin-top:16px}.join-copy ul{display:grid;gap:14px;margin-top:24px}.join-copy li{display:flex;gap:10px;align-items:start}.join-copy li i{color:var(--accent);font-size:20px}.order-section .join-grid{grid-template-columns:1fr 1fr}.order-section .form-panel{background:var(--surface);box-shadow:none}

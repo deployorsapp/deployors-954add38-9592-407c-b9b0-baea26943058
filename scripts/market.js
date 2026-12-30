@@ -1,15 +1,11 @@
 
 try{
-  const search=document.getElementById("stores-search"),category=document.getElementById("store-category"),storeCards=[...document.querySelectorAll(".store-card")],storeEmpty=document.getElementById("stores-empty");
-  function filterStores(){
-    const query=search.value.trim().toLowerCase(),kind=category.value;
-    let count=0;
-    storeCards.forEach(card=>{const match=(!query||(card.dataset.storeName+" "+card.dataset.category).toLowerCase().includes(query))&&(kind==="all"||kind===card.dataset.category);card.hidden=!match;if(match)count++});
-    storeEmpty.hidden=count>0;
-  }
-  if(search&&category&&storeEmpty){search.addEventListener("input",filterStores);category.addEventListener("change",filterStores)}
-  const productFilter=document.getElementById("product-store-filter"),productCards=[...document.querySelectorAll(".product-card")],productEmpty=document.getElementById("products-empty");
-  function filterProducts(){let count=0;productCards.forEach(card=>{const match=productFilter.value==="all"||card.dataset.store===productFilter.value;card.hidden=!match;if(match)count++});productEmpty.hidden=count>0}
-  if(productFilter&&productEmpty){productFilter.addEventListener("change",filterProducts);document.querySelectorAll(".store-select").forEach(button=>button.addEventListener("click",()=>{productFilter.value=button.dataset.store;filterProducts();document.getElementById("products").scrollIntoView({behavior:"smooth"})}))}
-  document.querySelectorAll(".choose-product").forEach(button=>button.addEventListener("click",()=>{const select=document.getElementById("order-product"),section=document.getElementById("order");if(select&&section){select.value=button.dataset.product;section.scrollIntoView({behavior:"smooth"});select.focus({preventScroll:true})}}));
+const search=document.getElementById("stores-search"),category=document.getElementById("store-category"),storeEmpty=document.getElementById("stores-empty"),grid=document.getElementById("stores-grid"),productFilter=document.getElementById("product-store-filter"),productEmpty=document.getElementById("products-empty");
+function filterStores(){let count=0;grid.querySelectorAll(".store-card").forEach(card=>{const query=search.value.trim().toLowerCase(),kind=category.value,match=(!query||(card.dataset.storeName+" "+card.dataset.category).toLowerCase().includes(query))&&(kind==="all"||kind===card.dataset.category);card.hidden=!match;if(match)count++});storeEmpty.hidden=count>0}
+function filterProducts(){let count=0;document.querySelectorAll(".product-card").forEach(card=>{const match=productFilter.value==="all"||card.dataset.store===productFilter.value;card.hidden=!match;if(match)count++});productEmpty.hidden=count>0}
+search.addEventListener("input",filterStores);category.addEventListener("change",filterStores);productFilter.addEventListener("change",filterProducts);
+grid.addEventListener("click",e=>{const button=e.target.closest(".store-select");if(button){const hasOption=[...productFilter.options].some(option=>option.value===button.dataset.store);productFilter.value=hasOption?button.dataset.store:"all";filterProducts();document.getElementById("products").scrollIntoView({behavior:"smooth"})}});
+document.querySelectorAll(".choose-product").forEach(button=>button.addEventListener("click",()=>{document.getElementById("order-product").value=button.dataset.product;document.getElementById("order").scrollIntoView({behavior:"smooth"})}));
+async function loadStores(){try{if(!window.Deployors||typeof Deployors.feed!=="function")return;const items=await Deployors.feed("catalog_items");if(!Array.isArray(items)||!items.length)return;const cards=items.filter(item=>{const d=item.data||item;return typeof d.name==="string"&&d.name.trim()}).map(item=>{const d=item.data||item,card=document.createElement("article"),info=document.createElement("div"),tag=document.createElement("span"),title=document.createElement("h3"),description=document.createElement("p");card.className="store-card";card.dataset.storeName=d.name;card.dataset.category=typeof d.category==="string"?d.category:"أخرى";info.className="store-info";tag.className="eyebrow";tag.textContent=card.dataset.category;title.textContent=d.name;description.textContent=typeof d.description==="string"?d.description:"متجر ضمن سوقنا.";info.append(tag,title,description);card.append(info);return card});if(cards.length){grid.querySelectorAll(".store-card").forEach(card=>card.remove());cards.forEach(card=>grid.insertBefore(card,storeEmpty));filterStores()}}catch(err){}}
+loadStores();
 }catch(err){}

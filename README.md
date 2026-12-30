@@ -17,12 +17,8 @@
 - `styles/layout.css`
 - `styles/components.css`
 - `styles/hero.css`
-- `styles/features.css`
 - `styles/market.css`
-- `styles/themes.css`
-- `styles/steps.css`
-- `styles/forms.css`
-- `styles/faq.css`
+- `styles/wizard.css`
 - `styles/responsive.css`
 - `styles/animations.css`
 - `styles/deployors-media.css`
@@ -32,8 +28,8 @@
 - `scripts/navigation.js`
 - `scripts/market.js`
 - `scripts/themes.js`
-- `scripts/plans.js`
-- `scripts/forms.js`
+- `scripts/order.js`
+- `scripts/wizard.js`
 - `scripts/app.js`
 - `scripts/deployors-media.js`
 
