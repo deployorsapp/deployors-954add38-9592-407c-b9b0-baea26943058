@@ -1,0 +1,9 @@
+{
+  "name": "سوقنا | سوق يجمع طموحك",
+  "short_name": "سوقنا | سوق ",
+  "description": "سوقنا مساحة عربية تجمع المتاجر ومنتجاتها في تجربة واحدة.",
+  "start_url": "./index.html",
+  "display": "browser",
+  "lang": "ar",
+  "dir": "rtl"
+}

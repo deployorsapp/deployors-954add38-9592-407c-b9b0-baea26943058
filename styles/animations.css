@@ -1,0 +1,2 @@
+
+a,button,.feature,.store-card,.product-card{transition:color .25s,background .25s,transform .25s,box-shadow .25s,border-color .25s}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}

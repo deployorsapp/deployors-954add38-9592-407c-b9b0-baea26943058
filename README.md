@@ -1,2 +1,44 @@
-# deployors-954add38-9592-407c-b9b0-baea26943058
-موقع أنشئ باستخدام Deployors
+# سوقنا | سوق يجمع طموحك
+
+موقع أنشئ باستخدام Deployors.
+
+## بنية المشروع
+
+- `index.html` المدخل الرئيسي.
+- `styles/` ملفات التصميم، و`scripts/` ملفات التفاعل، مرتبطة من المدخل بترتيبها.
+- `pages/` صفحات مكتملة مستقلة في مشاريع البناء المرحلي فقط.
+- `404.html` و`robots.txt` و`site.webmanifest` ملفات مساندة للاستضافة.
+- `vercel.json` و`netlify.toml` و`package.json` لإعداد الاستضافة والتشغيل المحلي.
+
+## ملفات التصميم
+
+- `styles/tokens.css`
+- `styles/base.css`
+- `styles/layout.css`
+- `styles/components.css`
+- `styles/hero.css`
+- `styles/features.css`
+- `styles/market.css`
+- `styles/themes.css`
+- `styles/steps.css`
+- `styles/forms.css`
+- `styles/faq.css`
+- `styles/responsive.css`
+- `styles/animations.css`
+- `styles/deployors-media.css`
+
+## ملفات التفاعل
+
+- `scripts/navigation.js`
+- `scripts/market.js`
+- `scripts/themes.js`
+- `scripts/plans.js`
+- `scripts/forms.js`
+- `scripts/app.js`
+- `scripts/deployors-media.js`
+
+## التشغيل والرفع
+
+الموقع ملفات ثابتة بلا خطوة بناء: ارفع المجلد كاملًا إلى أي استضافة ملفات ثابتة دون تغيير المسارات، أو شغّله محليًا بالأمر `npm start`.
+
+هذه نسخة مصدر ثابتة وليست خادمًا مستقلًا. وظائف سحابة Deployors وحسابات الزوار والدفع تحتاج الموقع المنشور داخل المنصة؛ نسخ الملفات وحده لا يربطها.
